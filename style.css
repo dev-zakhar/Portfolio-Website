@@ -1,0 +1,172 @@
+body {
+    background-color: #F9F8FB;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.header-title {
+    font-size: 20px;
+    color: #000000;
+    margin: 15px 0 0 0;
+}
+
+.header-subtitle {
+    font-size: 15px;
+    color: #555555;
+    margin: 10px 0 0 0;
+}
+
+.header-status {
+    background-color: #00ff2618;
+    color: #22FF00;
+    padding: 4px 5px;
+    border: 1px solid #00FF37;
+    border-radius: 20px;
+    margin: 15px 0 0 0;
+    font-size: 13px;
+}
+
+.header-text {
+    max-width: 600px;
+    text-align: center;
+    color: #333;
+    font-size: 15px;
+    line-height: 1;
+    margin: 15px 20px 0 20px;
+}
+
+.characteristics-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 460px;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px 0 0 0;
+}
+
+.characteristics {
+    text-align: center;
+    background-color: #d9d9d989;
+    border-radius: 20px;
+    padding: 4px;
+    white-space: nowrap;
+}
+
+.divider {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 15px 0 0 0;
+}
+
+.left-line,
+.right-line {
+    height: 1px;
+    flex: 1;
+    background-color: #ccc;
+    margin: 7px 0 0 0;
+}
+
+.divider-text {
+    font-size: 14px;
+    color: #555;
+    margin: 0 15px;
+}
+
+
+main {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.link-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    max-width: 700px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.card-title {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.card-subtitle {
+    font-size: 11px;
+    color: #555;
+}
+
+.card-description {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-decoration: none;
+    flex-grow: 1;
+}
+
+.github-card,
+.portfolio-card,
+.linkedin-card,
+.blog-card,
+.resume-card,
+.contact-card {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    min-width: 300px;
+    max-width: 700px;
+    margin: 0 20px 0 20px;
+    height: 80px;
+    transition: all 0.1s ease-in-out;
+}
+
+.card-icon {
+    margin: 20px 10px 20px 10px;
+    scale: 1.3;
+}
+
+.refer {
+    margin: 0 10px 0 0;
+    scale: 0.6;
+}
+/*
+.github-card:hover,
+.portfolio-card:hover,
+.linkedin-card:hover,
+.blog-card:hover,
+.resume-card:hover,
+.contact-card:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+    background: #22FF00;
+}
+*/
+
+@media (min-width: 768px) {
+    .link-cards {
+        flex-direction: row; 
+        flex-wrap: wrap;     
+        justify-content: center;
+        max-width: 900px;
+    }
+}
